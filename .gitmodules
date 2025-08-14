@@ -1,0 +1,9 @@
+[submodule "MoviesSpring"]
+	path = MoviesSpring
+	url = https://github.com/MihaelMajetic141/MoviesSpring
+[submodule "MoviesFastAPI"]
+	path = MoviesFastAPI
+	url = https://github.com/MihaelMajetic141/MoviesFastAPI
+[submodule "MoviesAndroid"]
+	path = MoviesAndroid
+	url = https://github.com/MihaelMajetic141/Movies
